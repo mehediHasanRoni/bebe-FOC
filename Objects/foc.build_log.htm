@@ -1,0 +1,77 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: µVision V5.37.0.0
+Copyright (C) 2022 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: ron nor, reaat, LIC=----
+ 
+Tool Versions:
+Toolchain:       MDK-Lite  Version: 5.37.0.0
+Toolchain Path:  C:\Keil_v5\ARM\ARMCLANG\Bin
+C Compiler:      ArmClang.exe V6.18
+Assembler:       Armasm.exe V6.18
+Linker/Locator:  ArmLink.exe V6.18
+Library Manager: ArmAr.exe V6.18
+Hex Converter:   FromElf.exe V6.18
+CPU DLL:         SARMCM3.DLL V5.37.0.0
+Dialog DLL:      DCM.DLL V1.17.5.0
+Target DLL:      STLink\ST-LINKIII-KEIL_SWO.dll V3.0.9.0
+Dialog DLL:      TCM.DLL V1.56.1.0
+ 
+<h2>Project:</h2>
+E:\1.Mehedi Hasan Roni\Software_project\FOC with B-G431B\foc.uvprojx
+Project File Date:  05/24/2026
+
+<h2>Output:</h2>
+*** Using Compiler 'V6.18', folder: 'C:\Keil_v5\ARM\ARMCLANG\Bin'
+Rebuild target 'Target 1'
+compiling system_stm32g4xx.c...
+generate3Phase.c(67): warning: implicitly declaring library function 'sin' with type 'double (double)' [-Wimplicit-function-declaration]
+        TIM1->CCR1 = sin(1)*400;
+                     ^
+generate3Phase.c(67): note: include the header <math.h> or explicitly provide a declaration for 'sin'
+generate3Phase.c(67): warning: implicit conversion turns floating-point number into integer: 'double' to 'uint32_t' (aka 'unsigned int') [-Wfloat-conversion]
+        TIM1->CCR1 = sin(1)*400;
+                   ~ ~~~~~~^~~~
+2 warnings generated.
+compiling generate3Phase.c...
+main.c(14): warning: implicit conversion increases floating-point precision: 'float' to 'double' [-Wdouble-promotion]
+        TIM1->CCR1 = (uint16_t)(200 + 199*sin(theta));
+                                          ~~~ ^~~~~
+main.c(23): warning: // comments are not allowed in this language [-Wcomment]
+        //for(volatile uint32_t i=0; i<3000; i++);
+        ^
+2 warnings generated.
+compiling main.c...
+assembling startup_stm32g431xx.s...
+linking...
+Program Size: Code=5976 RO-data=784 RW-data=0 ZI-data=1632  
+".\Objects\foc.axf" - 0 Error(s), 4 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: Keil
+                https://www.keil.com/pack/Keil.STM32G4xx_DFP.2.2.0.pack
+                Keil.STM32G4xx_DFP.2.2.0
+                STMicroelectronics STM32G4 Series Device Support
+
+Package Vendor: Keil
+                https://www.keil.com/pack/Keil.STM32G4xx_DFP.1.5.0.pack
+                Keil.STM32G4xx_DFP.1.5.0
+                STMicroelectronics STM32G4 Series Device Support, Drivers and Examples
+   * Component: Startup Version: 1.4.0
+
+<h2>Collection of Component include folders:</h2>
+  ./RTE/_Target_1
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: Keil.STM32CubeMX::Device:Startup:1.4.0
+      Source file:   MDK/Device/Source/ARM/STM32G4xx_DB_OPT.s
+      Source file:   MDK/Device/Source/ARM/STM32G4xx_SB_OPT.s
+Build Time Elapsed:  00:00:01
+</pre>
+</body>
+</html>
